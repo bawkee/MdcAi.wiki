@@ -83,7 +83,7 @@ Few notes:
 ## Additional Resources
 
 - [OpenAI Documentation](https://platform.openai.com/docs)
-- [OpenAI Pricing](https://openai.com/pricing)
+- [OpenAI API Pricing](https://openai.com/api/pricing)
 - Subscribe to OpenAI’s newsletter for free credit offers and updates.
 
 ------
