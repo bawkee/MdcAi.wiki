@@ -47,10 +47,11 @@ OpenAI provides $5 in free credits, but you must add a payment method to access 
    - Check **"Purchasing as a business"** if expensing for work.
    - ![Payment Setup](https://github.com/user-attachments/assets/d96e7f98-b225-4a02-aa58-2cc2a1ae60a4)
 
-### Manage Spending
-
+### All There
+Few notes:
 - **Disable auto-recharge** to avoid unexpected charges (recommended).
 - Monitor usage in the **Usage Dashboard**.
+- Top up credits at any time:
 - ![Top-Up Balance](https://github.com/user-attachments/assets/b4569298-b897-46b2-bd5b-70dafe33c759)
 
 ------
